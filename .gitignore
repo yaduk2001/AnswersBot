@@ -1,0 +1,9 @@
+.streamlit/
+base_model/
+finetuned _model/
+qa_dataset_improved_short.jsonl
+t.py
+train_model.py
+
+
+
